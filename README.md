@@ -1,4 +1,4 @@
-~
+
 <div align="center">
 
 # `ShankarSec`
@@ -112,4 +112,4 @@ $ cat about.txt
 <sub>Curiosity with purpose · Security with responsibility</sub>
 
 </div>
-~~~~
+
