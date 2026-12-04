@@ -35,15 +35,13 @@ $ cat about.txt
 ![Malware Analysis](https://img.shields.io/badge/Malware_Analysis-111827?style=flat-square&logo=virustotal&logoColor=5eead4)
 ![CTF Challenges](https://img.shields.io/badge/CTF_Challenges-111827?style=flat-square&logo=flag&logoColor=5eead4)
 ![Open-Source Security](https://img.shields.io/badge/Open_Source_Security-111827?style=flat-square&logo=opensourceinitiative&logoColor=5eead4)
+![Red Team](https://img.shields.io/badge/Red_Team-111827?style=flat-square&logo=bug&logoColor=5eead4)
+![Penetration Tester](https://img.shields.io/badge/Penetration_Tester-111827?style=flat-square&logo=metasploit&logoColor=5eead4)   
 
 ## `Tools & Technologies`
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-111827?style=flat-square&logo=kalilinux&logoColor=a3ff12)
 ![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=a3ff12)
-![Bash](https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=a3ff12)
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=a3ff12)
-![C](https://img.shields.io/badge/C-111827?style=flat-square&logo=c&logoColor=a3ff12)
-![C++](https://img.shields.io/badge/C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=a3ff12)
 ![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=a3ff12)
 ![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=a3ff12)
 ![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=a3ff12)
@@ -51,17 +49,24 @@ $ cat about.txt
 ![Metasploit](https://img.shields.io/badge/Metasploit-111827?style=flat-square&logo=metasploit&logoColor=a3ff12)
 ![Wireshark](https://img.shields.io/badge/Wireshark-111827?style=flat-square&logo=wireshark&logoColor=a3ff12)
 ![Nmap](https://img.shields.io/badge/Nmap-111827?style=flat-square&logo=linux&logoColor=a3ff12)
+![Splunk](https://img.shields.io/badge/Splunk-111827?style=flat-square&logoColor=a3ff12)
+![Wazuh](https://img.shields.io/badge/Wazuh-111827?style=flat-square&logoColor=a3ff12)
+![Nikto](https://img.shields.io/badge/Nikto-111827?style=flat-square&logoColor=a3ff12)
+![WhatWeb](https://img.shields.io/badge/WhatWeb-111827?style=flat-square&logoColor=a3ff12)
+![HTrack](https://img.shields.io/badge/HTrack-111827?style=flat-square&logoColor=a3ff12)
+![NeXt](https://img.shields.io/badge/NeXt-111827?style=flat-square&logoColor=a3ff12)
+![CrackMapExec](https://img.shields.io/badge/CrackMapExec-111827?style=flat-square&logoColor=a3ff12)
+![SMBClient](https://img.shields.io/badge/SMBClient-111827?style=flat-square&logoColor=a3ff12)
+![Impacket](https://img.shields.io/badge/Impacket-111827?style=flat-square&logoColor=a3ff12)
+![Hydra](https://img.shields.io/badge/Hydra-111827?style=flat-square&logoColor=a3ff12)
+![John the Ripper](https://img.shields.io/badge/John_the_Ripper-111827?style=flat-square&logoColor=a3ff12)
+![Armitage](https://img.shields.io/badge/Armitage-111827?style=flat-square&logoColor=a3ff12)
+![SQLMap](https://img.shields.io/badge/SQLMap-111827?style=flat-square&logoColor=a3ff12)
+![Searchsploit](https://img.shields.io/badge/Searchsploit-111827?style=flat-square&logoColor=a3ff12)
+![awk](https://img.shields.io/badge/awk-111827?style=flat-square&logoColor=a3ff12)
+![grep](https://img.shields.io/badge/grep-111827?style=flat-square&logoColor=a3ff12)
+![curl](https://img.shields.io/badge/curl-111827?style=flat-square&logoColor=a3ff12)   
 
-## `GitHub Stats`
-
-<div align="center">
-  <a href="https://github.com/ShankarSec">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShankarSec&show_icons=true&hide_border=true&bg_color=0d1117&title_color=5eead4&icon_color=a3ff12&text_color=c9d1d9&rank_icon=github" alt="ShankarSec GitHub statistics" />
-  </a>
-  <a href="https://github.com/ShankarSec">
-    <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ShankarSec&hide_border=true&background=0d1117&ring=5eead4&fire=a3ff12&currStreakLabel=5eead4&sideLabels=c9d1d9&dates=8b949e&sideNums=c9d1d9&currStreakNum=c9d1d9" alt="ShankarSec GitHub contribution streak" />
-  </a>
-</div>
 
 ## `Current Goals`
 
@@ -71,23 +76,20 @@ $ cat about.txt
 - [ ] Take on CTF challenges and document lessons learned
 - [ ] Contribute to open-source security projects
 
-## `Featured Projects`
-
-*Add your own projects here when ready. These links open your repositories page.*
+## Featured Projects
 
 | Project | Description | Link |
 |---|---|---|
-| **Project One** | Add a short description of your project. | [Browse repositories](https://github.com/ShankarSec?tab=repositories) |
-| **Project Two** | Add a short description of your project. | [Browse repositories](https://github.com/ShankarSec?tab=repositories) |
-| **Project Three** | Add a short description of your project. | [Browse repositories](https://github.com/ShankarSec?tab=repositories) |
+| **StillBrook** | Docker-based intentionally vulnerable enterprise cyber range for pentesting, network pivoting, incident investigation & privilege escalation. | [Repo](https://github.com/ShankarSec/Stillbrook) |
+| **SentinelLog** | SOC detection & incident analysis platform — multi-log analyzer with MITRE ATT&CK mapping, attack chain correlation & threat scoring. | [Repo](https://github.com/ShankarSec/SentinelLog) |
+| **osintmap** | Passive attack-surface intelligence platform in Go: evidence-backed discovery, change tracking, look-alike detection & phishing analysis with multi-format reports and a local dashboard. | [Repo](https://github.com/ShankarSec/osintmap) |   
 
 ## `Connect`
 
-[![Email](https://img.shields.io/badge/EMAIL-YOUR_EMAIL_HERE-111827?style=flat-square&logo=gmail&logoColor=5eead4)](mailto:YOUR_EMAIL_HERE)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-ADD_YOUR_PROFILE-111827?style=flat-square&logo=linkedin&logoColor=5eead4)](https://www.linkedin.com/)
-[![Social](https://img.shields.io/badge/SOCIAL-ADD_YOUR_LINK-111827?style=flat-square&logo=linktree&logoColor=5eead4)](https://github.com/ShankarSec)
+[![Email](https://img.shields.io/badge/EMAIL-YOUR_EMAIL_HERE-111827?style=flat-square&logo=gmail&logoColor=5eead4)](mailto:mshankar179@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-ADD_YOUR_PROFILE-111827?style=flat-square&logo=linkedin&logoColor=5eead4)](linkedin.com/in/shankar-m-929507223)
+[![TryHackMe](https://img.shields.io/badge/TRYHACKME-CSM000-111827?style=flat-square&logo=tryhackme&logoColor=5eead4)](https://tryhackme.com/p/CSM000)
 
-*Replace the email and social links with your own details.*
 
 ---
 
