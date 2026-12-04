@@ -17,14 +17,21 @@
 
 ---
 
-## `About Me`
+## About Me
 
-```bash
-$ cat about.txt
-> Interested in ethical hacking, defensive security, and threat detection.
-> Exploring network security, malware analysis, and CTF challenges.
-> Learning through hands-on practice and open-source security.
-```
+I am a cybersecurity learner focused on security investigation, detection engineering, and evidence-driven analysis.
+
+My interests include Active Directory security, threat detection, log intelligence, incident investigation, and security tooling. I enjoy building practical projects that transform raw technical evidence into understandable findings and actionable insights.
+
+Currently pursuing:
+- ADCD v4 AI
+- eCPPT
+- eCIR
+
+Core philosophy:
+
+> Evidence before conclusions.  
+> Explainable detection over black-box alerts.
 
 ## `Areas of Interest`
 
@@ -86,9 +93,16 @@ $ cat about.txt
 
 ## `Connect`
 
-[![Email](https://img.shields.io/badge/EMAIL-YOUR_EMAIL_HERE-111827?style=flat-square&logo=gmail&logoColor=5eead4)](mailto:mshankar179@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-ADD_YOUR_PROFILE-111827?style=flat-square&logo=linkedin&logoColor=5eead4)](linkedin.com/in/shankar-m-929507223)
+<div align="center">
+
+[![Email](https://img.shields.io/badge/EMAIL-mshankar179%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=5eead4)](mailto:mshankar179@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-SHANKAR_M-111827?style=flat-square&logo=linkedin&logoColor=5eead4)](https://www.linkedin.com/in/shankar-m-929507223/)
+
 [![TryHackMe](https://img.shields.io/badge/TRYHACKME-CSM000-111827?style=flat-square&logo=tryhackme&logoColor=5eead4)](https://tryhackme.com/p/CSM000)
+
+
+</div>
 
 
 ---
