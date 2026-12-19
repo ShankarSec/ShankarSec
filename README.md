@@ -1,131 +1,269 @@
-
 <div align="center">
 
 # `ShankarSec`
 
-### CYBERSECURITY · ETHICAL HACKING · DEFENSIVE SECURITY
+### CYBERSECURITY · INCIDENT RESPONSE · DIGITAL FORENSICS
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=800&color=5EEAD4&center=true&vCenter=true&width=720&lines=Exploring+ethical+hacking;Learning+defensive+security+%26+threat+detection;Interested+in+network+security+%26+malware+analysis;Practicing+with+CTFs+%26+open-source+security" alt="Animated introduction to ShankarSec's cybersecurity interests" />
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=800&color=5EEAD4&center=true&vCenter=true&width=720&lines=INE+eCIR+Certified;SOC+Operations+%26+Incident+Response;Security+Investigation+%26+Digital+Forensics;Building+Practical+Cybersecurity+Tools"
+  alt="Cybersecurity introduction"
+/>
 
-<br />
+<br/>
 
-[![Profile views](https://komarev.com/ghpvc/?username=ShankarSec&style=flat-square&color=5eead4&label=PROFILE+VISITORS)](https://github.com/ShankarSec)
-![Focus](https://img.shields.io/badge/FOCUS-CYBERSECURITY-5eead4?style=flat-square&labelColor=111827)
-![Mindset](https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-a3ff12?style=flat-square&labelColor=111827)
+<img
+  src="https://komarev.com/ghpvc/?username=ShankarSec&style=flat-square&color=5eead4&label=PROFILE+VISITORS"
+  alt="Profile visitors"
+/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/shankar-m-929507223/">
+  <img src="https://img.shields.io/badge/LinkedIn-Shankar_M-111827?style=flat-square&logo=linkedin&logoColor=5eead4" alt="LinkedIn"/>
+</a>
+
+<a href="https://github.com/ShankarSec">
+  <img src="https://img.shields.io/badge/GitHub-ShankarSec-111827?style=flat-square&logo=github&logoColor=5eead4" alt="GitHub"/>
+</a>
+
+<a href="https://tryhackme.com/p/CSM000">
+  <img src="https://img.shields.io/badge/TryHackMe-CSM000-111827?style=flat-square&logo=tryhackme&logoColor=5eead4" alt="TryHackMe"/>
+</a>
 
 </div>
 
 ---
 
-## About Me
+## `About Me`
 
-I am a cybersecurity learner focused on security investigation, detection engineering, and evidence-driven analysis.
+I'm an entry-level cybersecurity professional focused on **Security Operations (SOC), Incident Response, and Digital Forensics**.
 
-My interests include Active Directory security, threat detection, log intelligence, incident investigation, and security tooling. I enjoy building practical projects that transform raw technical evidence into understandable findings and actionable insights.
+I hold the **INE eLearnSecurity Certified Incident Responder (eCIR)** certification, with hands-on cybersecurity training through the INE platform.
 
-Currently pursuing:
-- ADCD v4 AI
-- eCPPT
-- eCIR
+I have also completed **8 months of Advanced Diploma in Cyber Defence (ADCD) training** at RedTeam Hacker Academy, with the final examination pending.
 
-Core philosophy:
+My technical interests include security monitoring, log analysis, threat detection, Active Directory security, network investigation, and developing practical cybersecurity tools.
+
+I enjoy building security projects that transform technical evidence into understandable findings and actionable insights.
+
+**Core Philosophy**
 
 > Evidence before conclusions.  
 > Explainable detection over black-box alerts.
 
+---
+
+## `Certifications & Training`
+
+| Certification / Training | Status |
+|:---|:---|
+| INE eLearnSecurity Certified Incident Responder (eCIR) | **Certified** |
+| Advanced Diploma in Cyber Defence (ADCD) | **Training Completed · Final Exam Pending** |
+| INE eLearnSecurity Certified Professional Penetration Tester (eCPPT) | **Preparing** |
+
+### Verified Certification
+
+<a href="https://certs.ine.com/a19d5d5f-8f8b-4d7e-91ab-b6b3a3a06a6d">
+  <img src="https://img.shields.io/badge/INE-eCIR_CERTIFIED-5eead4?style=for-the-badge&labelColor=111827" alt="INE eCIR Certified"/>
+</a>
+
+**INE eLearnSecurity Certified Incident Responder (eCIR)**
+
+<a href="https://certs.ine.com/a19d5d5f-8f8b-4d7e-91ab-b6b3a3a06a6d">View Official Certification</a>
+
+---
+
 ## `Areas of Interest`
 
-![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-111827?style=flat-square&logo=kalilinux&logoColor=5eead4)
-![Defensive Security](https://img.shields.io/badge/Defensive_Security-111827?style=flat-square&logo=securityscorecard&logoColor=5eead4)
-![Threat Detection](https://img.shields.io/badge/Threat_Detection-111827?style=flat-square&logo=datadog&logoColor=5eead4)
-![Network Security](https://img.shields.io/badge/Network_Security-111827?style=flat-square&logo=wireshark&logoColor=5eead4)
-![Malware Analysis](https://img.shields.io/badge/Malware_Analysis-111827?style=flat-square&logo=virustotal&logoColor=5eead4)
-![CTF Challenges](https://img.shields.io/badge/CTF_Challenges-111827?style=flat-square&logo=flag&logoColor=5eead4)
-![Open-Source Security](https://img.shields.io/badge/Open_Source_Security-111827?style=flat-square&logo=opensourceinitiative&logoColor=5eead4)
-![Red Team](https://img.shields.io/badge/Red_Team-111827?style=flat-square&logo=bug&logoColor=5eead4)
-![Penetration Tester](https://img.shields.io/badge/Penetration_Tester-111827?style=flat-square&logo=metasploit&logoColor=5eead4)   
+- Security Operations Center (SOC)
+- Incident Detection & Response
+- Digital Forensics & Incident Response (DFIR)
+- Security Log Analysis & Event Correlation
+- Threat Detection & MITRE ATT&CK
+- Network Traffic Analysis
+- Active Directory Security
+- OSINT & Attack Surface Intelligence
+- Ethical Hacking & Penetration Testing
+- Security Tool Development
+
+---
 
 ## `Tools & Technologies`
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-111827?style=flat-square&logo=kalilinux&logoColor=a3ff12)
-![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=a3ff12)
-![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=a3ff12)
-![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=a3ff12)
-![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=a3ff12)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-111827?style=flat-square&logo=burpsuite&logoColor=a3ff12)
-![Metasploit](https://img.shields.io/badge/Metasploit-111827?style=flat-square&logo=metasploit&logoColor=a3ff12)
-![Wireshark](https://img.shields.io/badge/Wireshark-111827?style=flat-square&logo=wireshark&logoColor=a3ff12)
-![Nmap](https://img.shields.io/badge/Nmap-111827?style=flat-square&logo=linux&logoColor=a3ff12)
-![Splunk](https://img.shields.io/badge/Splunk-111827?style=flat-square&logoColor=a3ff12)
-![Wazuh](https://img.shields.io/badge/Wazuh-111827?style=flat-square&logoColor=a3ff12)
-![Nikto](https://img.shields.io/badge/Nikto-111827?style=flat-square&logoColor=a3ff12)
-![WhatWeb](https://img.shields.io/badge/WhatWeb-111827?style=flat-square&logoColor=a3ff12)
-![HTrack](https://img.shields.io/badge/HTrack-111827?style=flat-square&logoColor=a3ff12)
-![NeXt](https://img.shields.io/badge/NeXt-111827?style=flat-square&logoColor=a3ff12)
-![CrackMapExec](https://img.shields.io/badge/CrackMapExec-111827?style=flat-square&logoColor=a3ff12)
-![SMBClient](https://img.shields.io/badge/SMBClient-111827?style=flat-square&logoColor=a3ff12)
-![Impacket](https://img.shields.io/badge/Impacket-111827?style=flat-square&logoColor=a3ff12)
-![Hydra](https://img.shields.io/badge/Hydra-111827?style=flat-square&logoColor=a3ff12)
-![John the Ripper](https://img.shields.io/badge/John_the_Ripper-111827?style=flat-square&logoColor=a3ff12)
-![Armitage](https://img.shields.io/badge/Armitage-111827?style=flat-square&logoColor=a3ff12)
-![SQLMap](https://img.shields.io/badge/SQLMap-111827?style=flat-square&logoColor=a3ff12)
-![Searchsploit](https://img.shields.io/badge/Searchsploit-111827?style=flat-square&logoColor=a3ff12)
-![awk](https://img.shields.io/badge/awk-111827?style=flat-square&logoColor=a3ff12)
-![grep](https://img.shields.io/badge/grep-111827?style=flat-square&logoColor=a3ff12)
-![curl](https://img.shields.io/badge/curl-111827?style=flat-square&logoColor=a3ff12)   
+### Security Monitoring & Investigation
 
+<img src="https://img.shields.io/badge/Splunk-111827?style=flat-square&logo=splunk&logoColor=5eead4" alt="Splunk"/>
+<img src="https://img.shields.io/badge/Wazuh-111827?style=flat-square&logoColor=5eead4" alt="Wazuh"/>
+<img src="https://img.shields.io/badge/ELK_Stack-111827?style=flat-square&logo=elastic&logoColor=5eead4" alt="ELK Stack"/>
+<img src="https://img.shields.io/badge/Wireshark-111827?style=flat-square&logo=wireshark&logoColor=5eead4" alt="Wireshark"/>
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-111827?style=flat-square&logoColor=5eead4" alt="MITRE ATT&CK"/>
 
-## `Current Goals`
+### Offensive Security & Networking
 
-- [ ] Practice ethical security testing in authorized environments
-- [ ] Explore defensive security and threat-detection techniques
-- [ ] Learn more about network analysis and malware analysis
-- [ ] Take on CTF challenges and document lessons learned
-- [ ] Contribute to open-source security projects
+<img src="https://img.shields.io/badge/Kali_Linux-111827?style=flat-square&logo=kalilinux&logoColor=5eead4" alt="Kali Linux"/>
+<img src="https://img.shields.io/badge/Nmap-111827?style=flat-square&logoColor=5eead4" alt="Nmap"/>
+<img src="https://img.shields.io/badge/Metasploit-111827?style=flat-square&logoColor=5eead4" alt="Metasploit"/>
+<img src="https://img.shields.io/badge/Active_Directory-111827?style=flat-square&logoColor=5eead4" alt="Active Directory"/>
 
-## Featured Projects
+### Programming & Development
 
-| Project | Description | Link |
-|---|---|---|
-| **StillBrook** | Docker-based intentionally vulnerable enterprise cyber range for pentesting, network pivoting, incident investigation & privilege escalation. | [Repo](https://github.com/ShankarSec/Stillbrook) |
-| **SentinelLog** | SOC detection & incident analysis platform — multi-log analyzer with MITRE ATT&CK mapping, attack chain correlation & threat scoring. | [Repo](https://github.com/ShankarSec/SentinelLog) |
-| **osintmap** | Passive attack-surface intelligence platform in Go: evidence-backed discovery, change tracking, look-alike detection & phishing analysis with multi-format reports and a local dashboard. | [Repo](https://github.com/ShankarSec/osintmap) |   
+<img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=5eead4" alt="Python"/>
+<img src="https://img.shields.io/badge/Go-111827?style=flat-square&logo=go&logoColor=5eead4" alt="Go"/>
+<img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=5eead4" alt="Docker"/>
+<img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=5eead4" alt="Git"/>
+<img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=5eead4" alt="Linux"/>
+<img src="https://img.shields.io/badge/PowerShell-111827?style=flat-square&logo=powershell&logoColor=5eead4" alt="PowerShell"/>
 
-## `Connect`
+---
 
-<div align="center">
+## `Featured Cybersecurity Projects`
 
-[![Email](https://img.shields.io/badge/EMAIL-mshankar179%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=5eead4)](mailto:mshankar179@gmail.com)
+### 01 · CLUESTREAM
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-SHANKAR_M-111827?style=flat-square&logo=linkedin&logoColor=5eead4)](https://www.linkedin.com/in/shankar-m-929507223/)
+**Security Log Analysis & Incident Investigation**
 
-[![TryHackMe](https://img.shields.io/badge/TRYHACKME-CSM000-111827?style=flat-square&logo=tryhackme&logoColor=5eead4)](https://tryhackme.com/p/CSM000)
+A security investigation platform combining command-line log analysis with a local investigation dashboard.
 
+**Key Capabilities**
 
-</div>
+- Security log analysis
+- Suspicious activity detection
+- Security event correlation
+- Evidence-based investigation
+- Structured incident reporting
+- Local investigation dashboard
 
+**Focus:** SOC Operations · Incident Response · Detection Engineering
+
+<a href="https://github.com/ShankarSec/ClueStream">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-111827?style=for-the-badge&logo=github&logoColor=5eead4" alt="CLUESTREAM Repository"/>
+</a>
+
+---
+
+### 02 · OSINTMap
+
+**OSINT & Attack Surface Intelligence Platform**
+
+A Go-based platform for passive reconnaissance, attack-surface intelligence, and evidence-driven security analysis.
+
+**Key Capabilities**
+
+- Passive IP and domain reconnaissance
+- Attack-surface discovery
+- Change tracking
+- Look-alike domain detection
+- Phishing email analysis
+- Evidence-based reporting
+- TXT, HTML, PDF, CSV, and JSON exports
+- Local dashboard and read-only REST API
+
+**Focus:** OSINT · Threat Intelligence · Attack Surface Analysis
+
+<a href="https://github.com/ShankarSec/osintmap">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-111827?style=for-the-badge&logo=github&logoColor=5eead4" alt="OSINTMap Repository"/>
+</a>
+
+---
+
+### 03 · Stillbrook Cyber Range
+
+**Docker-Based Cybersecurity Training Environment**
+
+An intentionally vulnerable enterprise cyber range designed for practical security training in an isolated environment.
+
+**Training Areas**
+
+- Network reconnaissance
+- Penetration testing
+- Privilege escalation
+- Network pivoting
+- Vulnerability investigation
+- Incident investigation
+
+**Focus:** Security Labs · Offensive Security · Defensive Investigation
+
+<a href="https://github.com/ShankarSec/Stillbrook">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-111827?style=for-the-badge&logo=github&logoColor=5eead4" alt="Stillbrook Repository"/>
+</a>
 
 ---
 
 <div align="center">
 
-> **“Understand the system. Reduce the risk. Keep learning.”**
+### Explore My Projects
 
-```text
-          .       *        .       +
-       .      .-""""""""-.       .
-             /  .-----.  \
-        *   |  /  ___  \  |    .
-            | |  [___]  | |
-         .  |  \       /  |       +
-            \   '-----'   /
-       .     '-._______.-'     *
-               /| || |\
-              /_|_||_|_\
-                DEFEND
-```
+<a href="https://github.com/ShankarSec?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW_MY_REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=5eead4" alt="View My Repositories"/>
+</a>
+
+</div>
+
+---
+
+## `Current Goals`
+
+- [x] Achieve INE eCIR certification
+- [x] Complete ADCD training
+- [ ] Complete INE eCPPT certification
+- [ ] Complete ADCD final examination
+- [ ] Strengthen SOC investigation and incident response skills
+- [ ] Expand Active Directory security knowledge
+- [ ] Improve detection engineering and security automation
+- [ ] Contribute to open-source cybersecurity projects
+- [ ] Continue developing practical security tools
+
+---
+
+## `Professional Background`
+
+Before transitioning into cybersecurity, I gained **5 years of professional experience in administration and documentation**.
+
+This experience strengthened my attention to detail, analytical thinking, documentation, and reporting skills, which I now apply to security investigations and incident reporting.
+
+---
+
+## `Career Interests`
+
+Open to cybersecurity internships and entry-level opportunities in:
+
+- SOC Analyst (L1)
+- Security Analyst
+- Incident Response Analyst
+- Cybersecurity / SOC Intern
+
+**Location:** Chennai, India · Open to On-site, Hybrid & Remote Opportunities
+
+---
+
+## `Connect With Me`
+
+<div align="center">
+
+<a href="mailto:mshankar179@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-mshankar179%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=5eead4" alt="Email"/>
+</a>
+
+<a href="https://www.linkedin.com/in/shankar-m-929507223/">
+  <img src="https://img.shields.io/badge/LINKEDIN-SHANKAR_M-111827?style=flat-square&logo=linkedin&logoColor=5eead4" alt="LinkedIn"/>
+</a>
+
+<a href="https://tryhackme.com/p/CSM000">
+  <img src="https://img.shields.io/badge/TRYHACKME-CSM000-111827?style=flat-square&logo=tryhackme&logoColor=5eead4" alt="TryHackMe"/>
+</a>
+
+<a href="https://github.com/ShankarSec">
+  <img src="https://img.shields.io/badge/GITHUB-ShankarSec-111827?style=flat-square&logo=github&logoColor=5eead4" alt="GitHub"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### “Understand the system. Reduce the risk. Keep learning.”
 
 <sub>Curiosity with purpose · Security with responsibility</sub>
 
 </div>
-
