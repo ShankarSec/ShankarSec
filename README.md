@@ -1,11 +1,11 @@
 <div align="center">
 
-# `ShankarSec`
+# `SHANKAR M`
 
-### CYBERSECURITY · INCIDENT RESPONSE · DIGITAL FORENSICS
+### 🔐 CYBERSECURITY · INCIDENT RESPONSE · PENETRATION TESTING · DIGITAL FORENSICS
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=800&color=5EEAD4&center=true&vCenter=true&width=720&lines=INE+eCIR+Certified;SOC+Operations+%26+Incident+Response;Security+Investigation+%26+Digital+Forensics;Building+Practical+Cybersecurity+Tools"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=800&color=5EEAD4&center=true&vCenter=true&width=720&lines=INE+eCIR+%26+eCPPT+Certified;SOC+Operations+%26+Incident+Response;Penetration+Testing+%26+Offensive+Security;Security+Investigation+%26+Digital+Forensics"
   alt="Cybersecurity introduction"
 />
 
@@ -36,20 +36,21 @@
 
 ## `About Me`
 
-I'm an entry-level cybersecurity professional focused on **Security Operations (SOC), Incident Response, and Digital Forensics**.
+I'm a cybersecurity professional with **dual offensive and defensive expertise**, certified in both **Incident Response (eCIR)** and **Penetration Testing (eCPPT)** through the INE platform.
 
-I hold the **INE eLearnSecurity Certified Incident Responder (eCIR)** certification, with hands-on cybersecurity training through the INE platform.
+My focus spans **SOC Operations, Incident Response, Digital Forensics, and Offensive Security** — from detecting and investigating threats to actively breaking into systems to understand attacker tradecraft.
 
-I have also completed **8 months of Advanced Diploma in Cyber Defence (ADCD) training** at RedTeam Hacker Academy, with the final examination pending.
+I have completed **8 months of Advanced Diploma in Cyber Defence (ADCD)** at RedTeam Hacker Academy, with the final examination pending.
 
-My technical interests include security monitoring, log analysis, threat detection, Active Directory security, network investigation, and developing practical cybersecurity tools.
+My technical interests include security monitoring, log analysis, threat detection, Active Directory security, network investigation, penetration testing, and developing practical cybersecurity tools.
 
 I enjoy building security projects that transform technical evidence into understandable findings and actionable insights.
 
 **Core Philosophy**
 
 > Evidence before conclusions.  
-> Explainable detection over black-box alerts.
+> Explainable detection over black-box alerts.  
+> Break it to understand it. Defend it to protect it.
 
 ---
 
@@ -57,34 +58,57 @@ I enjoy building security projects that transform technical evidence into unders
 
 | Certification / Training | Status |
 |:---|:---|
-| INE eLearnSecurity Certified Incident Responder (eCIR) | **Certified** |
+| INE eLearnSecurity Certified Incident Responder (eCIR) | **Certified** ✅ |
+| INE eLearnSecurity Certified Professional Penetration Tester (eCPPT) | **Certified** ✅ |
 | Advanced Diploma in Cyber Defence (ADCD) | **Training Completed · Final Exam Pending** |
-| INE eLearnSecurity Certified Professional Penetration Tester (eCPPT) | **Preparing** |
 
-### Verified Certification
+### Verified Certifications
 
 <a href="https://certs.ine.com/a19d5d5f-8f8b-4d7e-91ab-b6b3a3a06a6d">
   <img src="https://img.shields.io/badge/INE-eCIR_CERTIFIED-5eead4?style=for-the-badge&labelColor=111827" alt="INE eCIR Certified"/>
 </a>
 
-**INE eLearnSecurity Certified Incident Responder (eCIR)**
+<a href="https://certs.ine.com/61637c51-bab9-4a6f-b7ce-dbe973761a93#acc.sGO3A0fJ">
+  <img src="https://img.shields.io/badge/INE-eCPPT_CERTIFIED-5eead4?style=for-the-badge&labelColor=111827" alt="INE eCPPT Certified"/>
+</a>
 
-<a href="https://certs.ine.com/a19d5d5f-8f8b-4d7e-91ab-b6b3a3a06a6d">View Official Certification</a>
+<br/>
+
+**INE eLearnSecurity Certified Incident Responder (eCIR)**
+→ <a href="https://certs.ine.com/a19d5d5f-8f8b-4d7e-91ab-b6b3a3a06a6d">View Official Certification</a>
+
+**INE eLearnSecurity Certified Professional Penetration Tester (eCPPT)**
+→ <a href="https://certs.ine.com/61637c51-bab9-4a6f-b7ce-dbe973761a93#acc.sGO3A0fJ">View Official Certification</a>
 
 ---
 
-## `Areas of Interest`
+## `Skill Matrix`
 
-- Security Operations Center (SOC)
-- Incident Detection & Response
-- Digital Forensics & Incident Response (DFIR)
-- Security Log Analysis & Event Correlation
-- Threat Detection & MITRE ATT&CK
-- Network Traffic Analysis
-- Active Directory Security
-- OSINT & Attack Surface Intelligence
-- Ethical Hacking & Penetration Testing
-- Security Tool Development
+### 🛡️ Defensive Security
+
+| Skill | Level |
+|:---|:---|
+| SOC Operations & Monitoring | ⬛⬛⬛⬛⬜ |
+| Incident Detection & Response | ⬛⬛⬛⬛⬜ |
+| Digital Forensics & Memory Analysis | ⬛⬛⬛⬛⬜ |
+| Security Log Analysis & Correlation | ⬛⬛⬛⬛⬜ |
+| Threat Hunting & MITRE ATT&CK | ⬛⬛⬛⬛⬜ |
+| Network Traffic Analysis (PCAP) | ⬛⬛⬛⬛⬜ |
+| Active Directory Security | ⬛⬛⬛⬛⬜ |
+| Detection Engineering & SIEM | ⬛⬛⬛⬛⬜ |
+
+### ⚔️ Offensive Security
+
+| Skill | Level |
+|:---|:---|
+| Penetration Testing Methodology | ⬛⬛⬛⬛⬜ |
+| Network Exploitation | ⬛⬛⬛⬛⬜ |
+| Active Directory Attack Vectors | ⬛⬛⬛⬛⬜ |
+| Privilege Escalation (Linux/Windows) | ⬛⬛⬛⬛⬜ |
+| Web Application Security | ⬛⬛⬛⬛⬜ |
+| Post-Exploitation & Lateral Movement | ⬛⬛⬛⬛⬜ |
+| OSINT & Attack Surface Reconnaissance | ⬛⬛⬛⬛⬜ |
+| Social Engineering & Phishing Analysis | ⬛⬛⬛⬛⬜ |
 
 ---
 
@@ -97,13 +121,18 @@ I enjoy building security projects that transform technical evidence into unders
 <img src="https://img.shields.io/badge/ELK_Stack-111827?style=flat-square&logo=elastic&logoColor=5eead4" alt="ELK Stack"/>
 <img src="https://img.shields.io/badge/Wireshark-111827?style=flat-square&logo=wireshark&logoColor=5eead4" alt="Wireshark"/>
 <img src="https://img.shields.io/badge/MITRE_ATT%26CK-111827?style=flat-square&logoColor=5eead4" alt="MITRE ATT&CK"/>
+<img src="https://img.shields.io/badge/Sigma-111827?style=flat-square&logoColor=5eead4" alt="Sigma"/>
+<img src="https://img.shields.io/badge/Zeek-111827?style=flat-square&logoColor=5eead4" alt="Zeek"/>
 
 ### Offensive Security & Networking
 
 <img src="https://img.shields.io/badge/Kali_Linux-111827?style=flat-square&logo=kalilinux&logoColor=5eead4" alt="Kali Linux"/>
 <img src="https://img.shields.io/badge/Nmap-111827?style=flat-square&logoColor=5eead4" alt="Nmap"/>
 <img src="https://img.shields.io/badge/Metasploit-111827?style=flat-square&logoColor=5eead4" alt="Metasploit"/>
+<img src="https://img.shields.io/badge/Burp_Suite-111827?style=flat-square&logoColor=5eead4" alt="Burp Suite"/>
 <img src="https://img.shields.io/badge/Active_Directory-111827?style=flat-square&logoColor=5eead4" alt="Active Directory"/>
+<img src="https://img.shields.io/badge/Impacket-111827?style=flat-square&logoColor=5eead4" alt="Impacket"/>
+<img src="https://img.shields.io/badge/Cobalt_Strike-111827?style=flat-square&logoColor=5eead4" alt="Cobalt Strike"/>
 
 ### Programming & Development
 
@@ -113,6 +142,7 @@ I enjoy building security projects that transform technical evidence into unders
 <img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=5eead4" alt="Git"/>
 <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=5eead4" alt="Linux"/>
 <img src="https://img.shields.io/badge/PowerShell-111827?style=flat-square&logo=powershell&logoColor=5eead4" alt="PowerShell"/>
+<img src="https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=5eead4" alt="Bash"/>
 
 ---
 
@@ -120,7 +150,7 @@ I enjoy building security projects that transform technical evidence into unders
 
 ### 01 · CLUESTREAM
 
-**Security Log Analysis & Incident Investigation**
+**🛡️ Security Log Analysis & Incident Investigation**
 
 A security investigation platform combining command-line log analysis with a local investigation dashboard.
 
@@ -143,7 +173,7 @@ A security investigation platform combining command-line log analysis with a loc
 
 ### 02 · OSINTMap
 
-**OSINT & Attack Surface Intelligence Platform**
+**🔍 OSINT & Attack Surface Intelligence Platform**
 
 A Go-based platform for passive reconnaissance, attack-surface intelligence, and evidence-driven security analysis.
 
@@ -168,7 +198,7 @@ A Go-based platform for passive reconnaissance, attack-surface intelligence, and
 
 ### 03 · Stillbrook Cyber Range
 
-**Docker-Based Cybersecurity Training Environment**
+**⚔️ Docker-Based Cybersecurity Training Environment**
 
 An intentionally vulnerable enterprise cyber range designed for practical security training in an isolated environment.
 
@@ -204,12 +234,13 @@ An intentionally vulnerable enterprise cyber range designed for practical securi
 ## `Current Goals`
 
 - [x] Achieve INE eCIR certification
+- [x] Achieve INE eCPPT certification
 - [x] Complete ADCD training
-- [ ] Complete INE eCPPT certification
 - [ ] Complete ADCD final examination
 - [ ] Strengthen SOC investigation and incident response skills
-- [ ] Expand Active Directory security knowledge
+- [ ] Expand Active Directory attack & defense knowledge
 - [ ] Improve detection engineering and security automation
+- [ ] Build a home lab for hands-on penetration testing
 - [ ] Contribute to open-source cybersecurity projects
 - [ ] Continue developing practical security tools
 
@@ -219,7 +250,7 @@ An intentionally vulnerable enterprise cyber range designed for practical securi
 
 Before transitioning into cybersecurity, I gained **5 years of professional experience in administration and documentation**.
 
-This experience strengthened my attention to detail, analytical thinking, documentation, and reporting skills, which I now apply to security investigations and incident reporting.
+This experience strengthened my attention to detail, analytical thinking, documentation, and reporting skills, which I now apply to security investigations, incident reporting, and penetration test reports.
 
 ---
 
@@ -230,6 +261,7 @@ Open to cybersecurity internships and entry-level opportunities in:
 - SOC Analyst (L1)
 - Security Analyst
 - Incident Response Analyst
+- Penetration Tester (Junior)
 - Cybersecurity / SOC Intern
 
 **Location:** Chennai, India · Open to On-site, Hybrid & Remote Opportunities
@@ -262,8 +294,8 @@ Open to cybersecurity internships and entry-level opportunities in:
 
 <div align="center">
 
-### “Understand the system. Reduce the risk. Keep learning.”
+### "Understand the system. Break it. Defend it. Keep learning."
 
 <sub>Curiosity with purpose · Security with responsibility</sub>
 
-</div>
+</div>   
